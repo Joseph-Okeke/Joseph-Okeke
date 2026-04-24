@@ -13,5 +13,18 @@
 - Network-scanner
 - github-scrapper etc
 
+## TOOLS
+- Nmap
+- sqlmap
+- burp-suite
+- metasploit
+- owasp-zap
+- Dev tools
+- BeEF
+- dirbuster/dir
+- sublist3r
+- subfinder
+- Manual testing
+
 ## Contact
 - LinkedIn: https://linkedin/in/Joseph-okeke
