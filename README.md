@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Joseph 👋
 
-<!--
-**Joseph-Okeke/Joseph-Okeke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cybersecurity Enthusiast | Aspiring Penetration Tester
 
-Here are some ideas to get you started:
+-  Focus: Web Application Security
+-  Learning: Bug Bounty & Pentesting
+-  Based in Abuja, Nigeria
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- SQL Injection Labs
+- API Security Testing
+- web-scrapper
+- Network-scanner
+- github-scrapper etc
+
+## Contact
+- LinkedIn: https://linkedin/in/Joseph-okeke
